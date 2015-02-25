@@ -1,4 +1,15 @@
-### Building the example...
+### About
+The example app shows a *Hello World* Android app with a menu option. Upon starting, a toast should appear, indicating **"logged message"**. The same message appears whenever the **Settings** menu option is selected.
+
+Note that by default, the example app uses a demo token, so the log requests will succeed but will be inaccessible to you. Be sure to use your own [authorization token](https://www.loggly.com/docs/customer-token-authentication-token/) in [`ExampleApp.java`](https://github.com/tony19/timber-loggly/blob/master/example/app/src/main/java/com/github/tony19/timber/loggly/demo/ExampleApp.java#L38) so that you can access the example's log messages from your own Loggly account.
+
+### Instructions
+ 1. Build the example, using the instructions below.
+ 2. Install the apk on your Android phone or emulator.
+ 3. Open **TimberLogglyDemo** application. Select the **Settings** menu option.
+ 4. Check your Loggly account for the log messages. Note it may take a few seconds for the logs to appear there.
+
+### Building the example
 The example uses Gradle to build. You can build either from the command line or Android Studio.
 
 #### from command line
@@ -65,9 +76,3 @@ The example uses Gradle to build. You can build either from the command line or 
     BUILD SUCCESSFUL
 
     Total time: 20.551 secs
-
-### Running the example...
-
- 1. Install the apk.
- 2. Open **TimberLogglyDemo** application
-    Upon starting, a toast should appear, indicating **"logged message"**. The same message appears whenever the **Settings** menu option is selected.
